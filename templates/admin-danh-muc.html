@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Quản lý danh mục sản phẩm</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/admin-danh-muc.css') }}">
+</head>
+
+<body>
+
+<div class="page-wrapper">
+
+    <h2 class="page-title">Quản lý danh mục sản phẩm</h2>
+
+    <div class="content-wrapper">
+
+        <!-- LEFT: TABLE -->
+        <div class="table-section">
+
+            <div class="table-tools">
+                <select>
+                    <option>15</option>
+                    <option>25</option>
+                    <option>50</option>
+                </select>
+
+                <input type="text" placeholder="Nhập tiêu đề tìm kiếm → Nhấn Enter">
+                <button class="btn-add">+ Thêm mới</button>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>STT</th>
+                        <th>ID</th>
+                        <th>Tên danh mục</th>
+                        <th>Ngày sửa</th>
+                        <th>Thứ tự</th>
+                        <th>Trạng thái</th>
+                        <th>Tác vụ</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td><td>1</td>
+                        <td>Dưỡng não Thái Minh 80V</td>
+                        <td>29/07/2020</td>
+                        <td>1</td>
+                        <td class="active">Hoạt động</td>
+                        <td>
+                            <span class="icon view">👁</span>
+                            <span class="icon edit">✏</span>
+                            <span class="icon delete" onclick="openDeleteModal()">🗑</span>
+
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td><td>2</td>
+                        <td>Siro Hevi Ho</td>
+                        <td>29/07/2020</td>
+                        <td>2</td>
+                        <td class="active">Hoạt động</td>
+                        <td>
+                            <span class="icon view">👁</span>
+                            <span class="icon edit">✏</span>
+                            <span class="icon delete" onclick="openDeleteModal()">🗑</span>
+
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td><td>7</td>
+                        <td>Khương Thảo Đan 120V</td>
+                        <td>29/07/2020</td>
+                        <td>3</td>
+                        <td class="locked">Đang khóa</td>
+                        <td>
+                            <span class="icon view">👁</span>
+                            <span class="icon edit">✏</span>
+                            <span class="icon delete" onclick="openDeleteModal()">🗑</span>
+
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td><td>7</td>
+                        <td>Vương Niệu Đan 80V</td>
+                        <td>29/07/2020</td>
+                        <td>3</td>
+                        <td class="locked">Đang khóa</td>
+                        <td>
+                            <span class="icon view">👁</span>
+                            <span class="icon edit">✏</span>
+                            <span class="icon delete" onclick="openDeleteModal()">🗑</span>
+
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td><td>7</td>
+                        <td>Bình vị Thái Minh 80V</td>
+                        <td>29/07/2020</td>
+                        <td>3</td>
+                        <td class="locked">Đang khóa</td>
+                        <td>
+                            <span class="icon view">👁</span>
+                            <span class="icon edit">✏</span>
+                            <span class="icon delete" onclick="openDeleteModal()">🗑</span>
+
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td><td>7</td>
+                        <td>Nhũ Đan 20V</td>
+                        <td>29/07/2020</td>
+                        <td>3</td>
+                        <td class="locked">Đang khóa</td>
+                        <td>
+                            <span class="icon view">👁</span>
+                            <span class="icon edit">✏</span>
+                            <span class="icon delete" onclick="openDeleteModal()">🗑</span>
+
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="table-footer">
+                Tổng số có: <strong>9</strong> danh mục
+            </div>
+
+        </div>
+
+        <!-- RIGHT: FORM -->
+        <div class="form-section">
+            <h3>THÔNG TIN DANH MỤC SẢN PHẨM</h3>
+
+            <label>Tên danh mục (Title)</label>
+            <input type="text">
+
+            <label>Từ khóa SEO</label>
+            <input type="text">
+
+            <label>Mô tả SEO</label>
+            <textarea></textarea>
+
+            <label>Thứ tự</label>
+            <input type="number">
+
+            <label>Trạng thái</label>
+            <div class="radio-group">
+                <label><input type="radio" name="status"> Hoạt động</label>
+                <label><input type="radio" name="status"> Đang khóa</label>
+            </div>
+
+            <div class="form-actions">
+                <button class="btn-reset">↺ Nhập lại</button>
+                <button class="btn-save">💾 Ghi lại</button>
+            </div>
+        </div>
+
+    </div>
+    
+</div>
+<!-- DELETE CONFIRM MODAL -->
+<div id="deleteModal" class="modal-overlay">
+    <div class="modal-box">
+        <h3>Xác nhận xóa</h3>
+        <p>Bạn có chắc chắn muốn xóa danh mục này không?</p>
+        <div class="modal-actions">
+            <button class="btn-cancel" onclick="closeDeleteModal()">Không</button>
+            <button class="btn-confirm" onclick="confirmDelete()">Có</button>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

@@ -29,5 +29,13 @@ def tuyen_dung():
 def lien_he():
     return render_template("lien-he.html")
 
+@app.route("/admin")
+def admin():
+    return render_template("admin.html")
+
+@app.route("/admin/danh-muc")
+def admin_danh_muc():
+    return render_template("admin-danh-muc.html")
+
 if __name__ == "__main__":
     app.run(debug=True)

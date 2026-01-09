@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Quản trị hệ thống</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+</head>
+<body>
+
+<div class="admin-wrapper">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2>Quản trị hệ thống</h2>
+        <h2>Đỗ Khắc Việt</h2>
+        <ul>
+            <li>📊 Bảng điều khiển</li>
+            <li>👤 Quản lý tài khoản</li>
+            <li>🖼 Quản lý Banner</li>
+            <li>📝 Quản lý giới thiệu</li>
+            <li>📰 Danh mục tin tức</li>
+            <li><a href="/admin/danh-muc">📦 Quản lý sản phẩm</a></li>
+            <li>🏢 Thông tin công ty</li>
+        </ul>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main-content">
+
+        <!-- TOP BAR -->
+        <div class="topbar">
+            <input type="text" placeholder="Search...">
+            <div class="user">
+                👤 Admin
+            </div>
+        </div>
+
+        <!-- DASHBOARD -->
+        <h1>Quản trị nội dung</h1>
+
+        <div class="dashboard">
+
+            <div class="card red">
+                <h2>12</h2>
+                <p>Sản phẩm</p>
+                <span>Chi tiết</span>
+            </div>
+
+            <div class="card blue">
+                <h2>3</h2>
+                <p>Bài viết tin tức</p>
+                <span>Chi tiết</span>
+            </div>
+
+            <div class="card green">
+                <h2>5</h2>
+                <p>Dữ liệu trang web</p>
+                <span>Chi tiết</span>
+            </div>
+
+            <div class="card yellow">
+                <h2>2</h2>
+                <p>Tài khoản người dùng</p>
+                <span>Chi tiết</span>
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>
