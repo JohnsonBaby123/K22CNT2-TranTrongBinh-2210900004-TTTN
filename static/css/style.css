@@ -1,0 +1,406 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+}
+
+/* CONTAINER */
+.container {
+    width: 1200px;
+    margin: auto;
+}
+
+/* TOP BAR */
+.top-bar {
+    background: #ffffff;
+    border-bottom: 1px solid #ddd;
+}
+
+.top-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.logo p {
+    font-size: 13px;
+    color: #666;
+}
+
+.hotline span {
+    color: #f39c12;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* MENU */
+.menu {
+    background: #0c2d57;
+}
+
+.menu-content {
+    display: flex;
+}
+
+.menu a {
+    color: white;
+    padding: 15px 20px;
+    text-decoration: none;
+    font-size: 14px;
+    display: block;
+}
+
+.menu a:hover,
+.menu a.active {
+    background: #f39c12;
+}
+
+/* ================= BANNER ẢNH ================= */
+
+.banner {
+    width: 100%;
+    height: 450px;                 /* 👈 tăng/giảm tùy bạn */
+    overflow: hidden;
+    background: #0c2d57;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;             /* 👈 ôm trọn banner */
+    display: block;
+}
+
+/* ❌ KHÔNG dùng banner-content, banner-text nữa */
+
+/* ================= SẢN PHẨM ================= */
+
+.products {
+    padding: 60px 0;
+    background: #f5f7fa;
+}
+
+.products h2 {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 40px;
+    color: #0c2d57;
+}
+
+/* GRID SẢN PHẨM */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* CARD SẢN PHẨM */
+.product-item {
+    background: #ffffff;
+    border: 1px solid #e1e1e1;
+    padding: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.product-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.product-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.product-item h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.product-item a {
+    display: inline-block;
+    padding: 8px 16px;
+    background: #0c2d57;
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.product-item a:hover {
+    background: #f39c12;
+}
+
+
+/* ===== GIỚI THIỆU ===== */
+
+.intro {
+    padding: 60px 0;
+    background: #f7f9fc;
+}
+
+.intro h1 {
+    font-size: 28px;
+    color: #0c2d57;
+    margin-bottom: 20px;
+}
+
+.intro p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.intro-list {
+    margin-top: 20px;
+}
+
+.intro-list li {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+/* ===== DỊCH VỤ ===== */
+
+.services {
+    padding: 60px 0;
+    background: #f5f7fa;
+}
+
+.services h1 {
+    text-align: center;
+    font-size: 28px;
+    color: #0c2d57;
+    margin-bottom: 15px;
+}
+
+.services-desc {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 40px;
+    color: #555;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.service-item {
+    background: #fff;
+    padding: 25px;
+    border: 1px solid #e0e0e0;
+}
+
+.service-item h3 {
+    font-size: 18px;
+    color: #0c2d57;
+    margin-bottom: 10px;
+}
+
+.service-item p {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.6;
+}
+/* ===== TIN TỨC ===== */
+
+.news {
+    padding: 60px 0;
+    background: #f7f9fc;
+}
+
+.news h1 {
+    font-size: 28px;
+    color: #0c2d57;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.news-list {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.news-item {
+    display: flex;
+    background: #fff;
+    border: 1px solid #e0e0e0;
+}
+
+.news-item img {
+    width: 280px;
+    height: 180px;
+    object-fit: cover;
+}
+
+.news-content {
+    padding: 20px;
+}
+
+.news-content h3 {
+    font-size: 18px;
+    color: #0c2d57;
+    margin-bottom: 10px;
+}
+
+.news-content p {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.news-content a {
+    color: #f39c12;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.news-content a:hover {
+    text-decoration: underline;
+}
+/* ===== TUYỂN DỤNG ===== */
+
+.recruitment {
+    padding: 60px 0;
+    background: #f5f7fa;
+}
+
+.recruitment h1 {
+    text-align: center;
+    font-size: 28px;
+    color: #0c2d57;
+    margin-bottom: 15px;
+}
+
+.recruitment-desc {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 40px;
+    font-size: 15px;
+    color: #555;
+    line-height: 1.6;
+}
+
+.job-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.job-item {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    padding: 25px;
+}
+
+.job-item h3 {
+    font-size: 18px;
+    color: #0c2d57;
+    margin-bottom: 10px;
+}
+
+.job-item p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.job-item a {
+    display: inline-block;
+    padding: 8px 15px;
+    border: 1px solid #f39c12;
+    color: #f39c12;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.job-item a:hover {
+    background: #f39c12;
+    color: #fff;
+}
+/* ===== LIÊN HỆ ===== */
+
+.contact {
+    padding: 60px 0;
+    background: #f7f9fc;
+}
+
+.contact h1 {
+    text-align: center;
+    font-size: 28px;
+    color: #0c2d57;
+    margin-bottom: 40px;
+}
+
+.contact-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.contact-info {
+    background: #fff;
+    padding: 30px;
+    border: 1px solid #e0e0e0;
+}
+
+.contact-info h3 {
+    margin-bottom: 15px;
+    color: #0c2d57;
+}
+
+.contact-info p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.contact-form {
+    background: #fff;
+    padding: 30px;
+    border: 1px solid #e0e0e0;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.contact-form textarea {
+    height: 120px;
+    resize: none;
+}
+
+.contact-form button {
+    padding: 10px 20px;
+    background: #f39c12;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.contact-form button:hover {
+    opacity: 0.9;
+}
